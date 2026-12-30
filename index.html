@@ -4,91 +4,93 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Daily Tasks</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="bg-gray-100 min-h-screen p-6">
 
-    <header>
-        <h1>My Daily Tasks</h1>
-        <p>Organize your day, one task at a time.</p>
+    <header class="mb-6">
+        <h1 class="text-3xl font-bold text-gray-800">My Daily Tasks</h1>
+        <p class="text-gray-600 mt-2">Organize your day, one task at a time.</p>
     </header>
     <main>
-    <h2>Add Task</h2>
-    <form>
-        <div>
+    <h2 class="text-xl font-semibold text-gray-800 mb-4">Add Task</h2>
+    <form class="flex flex-col gap-4 mb-6">
+        <div class="flex flex-col gap-2">
             <label for="task-title" >Task title:</label>
-            <input type = "text" id="task-title" >
+            <input type = "text" id="task-title"  class="border border-gray-300 rounded px-2 py-1">
         </div>
-        <div>
+        <div class="flex flex-col gap-2">
             <label for="due-date">Due Date:</label>
-            <input type = "date" id="due-date">
+            <input type = "date" id="due-date" class="border border-gray-300 rounded px-2 py-1">
         </div>
-        <div>
+        <div class="flex flex-col gap-2">
             <label for="priority">Priority:</label>
-           <select id="priority">
+           <select id="priority" class="border border-gray-300 rounded px-2 py-1">
             <option  >Low</option>
             <option >Medium</option>
             <option >High</option>
            </select> 
 
         </div>
-        <button type="submit">Add Task</button>
+        <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Add Task</button>
 
     </form>
     <section>
-        <button type="button">All</button>
-        <button type="button">Active</button>
-        <button type="button">Completed</button>
+        <button type="button" class="bg-gray-300 text-gray-700 px-4 py-2 rounded hover:bg-gray-400">All</button>
+        <button type="button" class="bg-gray-300 text-gray-700 px-4 py-2 rounded hover:bg-gray-400">Active</button>
+        <button type="button" class="bg-gray-300 text-gray-700 px-4 py-2 rounded hover:bg-gray-400">Completed</button>
     </section>
-    <section>
+    <section class="mt-6">
         <h2>My Tasks</h2>
 
-        <ul>
-            <li>
+        <ul class="mb-4">
+            <li class="task-row">
                 <input type="checkbox">
                 <span>Complete HTML  Assignment</span>
-                <span>High</span>
+                <span class="bg-red-100 text-red-700 px-2 py-1 rounded">High</span>
                 <span>Due 31 Dec 2026</span>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
+                <button type="button" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Edit</button>
+                <button type="button" class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600">Delete</button>
             </li>
-            <li>
+            <li class="task-row">
                 <input type="checkbox">
                 <span>Complete Javascript  Assignment</span>
-                <span>Medium</span>
+                <span class="bg-yellow-100 text-yellow-700 px-2 py-1 rounded">Medium</span>
                 <span>Due 1 Jan 2027</span>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
+                <button type="button" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Edit</button>
+                <button type="button" class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600">Delete</button>
             </li>
-            <li>
-                <input type="checkbox">
-                <span>Complete Tailwind Assignment</span>
-                <span>Low</span>
+            <li class="task-row">
+                <input type="checkbox" checked>
+                <span class="line-through text-gray-500">Complete Tailwind Assignment</span>
+                <span class="bg-green-100 text-green-700 px-2 py-1 rounded">Low</span>
                 <span>Due 29 Dec 2026</span>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
+                <button type="button" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Edit</button>
+                <button type="button" class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600">Delete</button>
             </li>
-            <li>
+            <li class="task-row">
                 <input type="checkbox">
                 <span>Learn css</span>
-                <span>High</span>
+                <span class="bg-red-100 text-red-700 px-2 py-1 rounded">High</span>
                 <span>Due 11 Dec 2026</span>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
+                <button type="button" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Edit</button>
+                <button type="button" class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600">Delete</button>
             </li>
-            <li>
+            <li class="task-row">
                 <input type="checkbox">
                 <span>Complete React  Assignment</span>
-                <span>Medium</span>
+                <span class="bg-yellow-100 text-yellow-700 px-2 py-1 rounded">Medium</span>
                 <span>Due 31 Dec 2026</span>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
+                <button type="button" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Edit</button>
+                <button type="button" class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600">Delete</button>
             </li>
         </ul>
 
     </section>
     </main>
 
-    <footer>
+    <footer class="mt-6 text-center text-sm text-gray-600">
         My Daily Tasks - DigiSkills 3.0 Batch-05
     </footer>
 </body>
