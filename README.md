@@ -16,4 +16,4 @@ Open `index.html` in a browser, or use the VS Code Live Server extension. Tailwi
 
 ## GitHub
 
-Add the public GitHub repository URL here after publishing the project.
+Public repository: https://github.com/MUsman236-cmd/todo-application
